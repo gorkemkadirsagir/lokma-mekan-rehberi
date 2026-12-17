@@ -2,6 +2,8 @@
 
 Mekânları arayıp puanlayabileceğiniz, yorum yazabileceğiniz Laravel uygulaması.
 
+![Lokma mekân listesi](docs/ekran.png)
+
 ## Özellikler
 
 - Ada, mutfak türüne, şehre veya semte göre arama
